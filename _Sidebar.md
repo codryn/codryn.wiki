@@ -5,3 +5,6 @@
 * Blueprints
 * Campaigns
 * Elements
+
+
+[Report Issue](https://github.com/codryn/codryn/issues/new)
