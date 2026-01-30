@@ -1,4 +1,4 @@
-API
+[API](https://github.com/codryn/codryn/wiki/Codryn-RESTful-API)
 * Rulesets
 * Definitions
 * Compendiums
