@@ -2,6 +2,45 @@
 
 All Codryn functionality is exposed through a RESTful API. Below are the main endpoints and their descriptions.
 
+## Overview
+
+### User Management
+including authentication, user CRUD, password reset, profile management, and admin operations.
+
+**Features**:
+- Email/username authentication with bcrypt password hashing
+- Session management (single active session per user)
+- User registration and profile management
+- Password reset with email verification
+- Multi-language support (German/English)
+- User icon upload with Gravatar support
+- Admin user management (create, disable, enable, purge)
+- Soft-delete with admin purge capability
+- Rate limiting (5 failed login attempts per 15 minutes per IP)
+- Structured audit logging
+
+### Ruleset & Definition Management
+
+**Features**:
+- Create and manage game system rulesets
+- Semantic versioning with copy-on-write storage
+- Archetype and prototype definitions
+- Campaign-to-ruleset linking with upgrade workflows
+- Community ruleset publishing and discovery
+- Ownership-based access control
+- Search, filtering, and pagination support
+
+**Rate Limits**:
+- Ruleset reads: 60 requests/minute
+- Ruleset writes: 20 requests/minute
+- Icon uploads: 5 requests/minute
+
+### Compendium & Blueprint Management
+TODO
+
+### Campaign & Element Management
+TODO
+
 ## Authentication
 All API requests require authentication via a session token. Include the session token in the `Authorization` header of your requests:
 ```Authorization: Bearer YOUR_SESSION_TOKEN```
